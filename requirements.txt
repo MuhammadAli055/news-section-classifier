@@ -1,0 +1,10 @@
+# Runtime dependencies of the Streamlit app (also used by Streamlit Community Cloud).
+# Tested with Python 3.12.  scikit-learn must match the version used for training,
+# otherwise the saved model cannot be loaded.
+streamlit==1.68.0
+scikit-learn==1.9.1
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+joblib==1.6.0
+altair==6.3.0

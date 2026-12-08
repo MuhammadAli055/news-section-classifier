@@ -1,0 +1,8 @@
+# Everything needed to run the notebook, retrain the model (src/train.py) and run the tests.
+# Install with:  pip install -r requirements-dev.txt
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+nltk==3.10.4          # only for the stemming experiment in notebook section 13.1
+ipykernel==7.4.0      # lets VS Code / Jupyter run the notebook (or: pip install jupyterlab)
+pytest==9.2.0
