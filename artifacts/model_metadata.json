@@ -1,0 +1,97 @@
+{
+  "project": "News Category Classification - NLP multiclass text classification",
+  "model_name": "Linear SVM + calibration",
+  "classifier_class": "CalibratedClassifierCV",
+  "pipeline_steps": [
+    "clean",
+    "features",
+    "clf"
+  ],
+  "best_hyperparameters": {
+    "clf__C": 0.1,
+    "features__word__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "text_representation": {
+    "type": "word+char",
+    "stop_words": "english",
+    "class_weight": "balanced",
+    "n_features": 76839
+  },
+  "input": "headline + '. ' + short_description (raw text; the pipeline cleans it)",
+  "classes": [
+    "BLACK VOICES",
+    "BUSINESS",
+    "COLLEGE",
+    "COMEDY",
+    "CRIME",
+    "CULTURE & ARTS",
+    "DIVORCE",
+    "EDUCATION",
+    "ENTERTAINMENT",
+    "ENVIRONMENT",
+    "FIFTY",
+    "FOOD & DRINK",
+    "GOOD NEWS",
+    "HOME & LIVING",
+    "IMPACT",
+    "LATINO VOICES",
+    "MEDIA",
+    "MONEY",
+    "PARENTING",
+    "POLITICS",
+    "QUEER VOICES",
+    "RELIGION",
+    "SCIENCE",
+    "SPORTS",
+    "STYLE & BEAUTY",
+    "TECH",
+    "TRAVEL",
+    "U.S. NEWS",
+    "WEDDINGS",
+    "WEIRD NEWS",
+    "WELLNESS",
+    "WOMEN",
+    "WORLD NEWS"
+  ],
+  "data": {
+    "records_in_file": 209527,
+    "valid_records_after_cleaning": 209020,
+    "sample_size": 10000,
+    "train_size": 8000,
+    "test_size": 2000,
+    "random_seed": 42,
+    "legacy_labels_merged": true
+  },
+  "validation": {
+    "cv_folds": 5,
+    "selection_metric": "cross-validated macro-F1 on the training set",
+    "cv_macro_f1_of_selected_model": 0.43937249177247795
+  },
+  "test_metrics": {
+    "accuracy": 0.593,
+    "precision_macro": 0.4937846103264944,
+    "recall_macro": 0.4291082990827326,
+    "f1_macro": 0.45018069561274116,
+    "precision_weighted": 0.57825781165443,
+    "recall_weighted": 0.593,
+    "f1_weighted": 0.578322312851847,
+    "top3_accuracy": 0.802
+  },
+  "dataset_source": {
+    "name": "News Category Dataset v3 (HuffPost, 2012-2022)",
+    "url": "https://www.kaggle.com/datasets/rmisra/news-category-dataset",
+    "citation": "Misra, Rishabh. 'News Category Dataset.' arXiv:2209.11429 (2022)."
+  },
+  "library_versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0"
+  },
+  "trained_at_utc": "2026-12-06T08:17:40+00:00",
+  "run_mode": "full"
+}
